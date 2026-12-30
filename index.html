@@ -1,103 +1,155 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Shireesha | My Portfolio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
     <header>
         <h1>Welcome to My Portfolio</h1>
-        <div>
+        <p>Computer Science Engineering Student | Aspiring Developer</p>
+
+        <nav>
             <a href="#about"><button class="button">About</button></a>
             <a href="#Skills"><button class="button">Skills</button></a>
             <a href="#Projects"><button class="button">Projects</button></a>
             <a href="#Contact"><button class="button">Contact</button></a>
-        </div>
+        </nav>
     </header>
+
     <main>
-    <section id="about">
-        <h1>Kollampally Shireesha</h1>
-        <img src="srinu.jpg" alt="A photo of me" height="400">
-        <p>I am passionate webdeveloper with a focus on frontend technologies</p>
-        <p>I am currently pursuing my b.tech in <em>CMRIT Engineering College</em></p>
-        <p>I have learnt web development<br>from code with swaroop</p>
-        <p>you can<strong> click here </strong>to check out what i have learnt in HTML,CSS,JS</p>
-    </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h1>About Me</h1>
+
+            <img src="C:\Users\ksiri\Downloads\siri.jpg" alt="Shireesha Profile Photo" class="profile">
+
+            <h2>Kollampally Shireesha</h2>
+
+            <p>I am a passionate Computer Science Engineering student
+                interested in web development and programming.</p>
+
+            <p>I am currently pursuing my B.Tech at
+                <em>CMRIT Engineering College</em>.</p>
+
+            <p>I have learned web development using HTML, CSS
+                and JavaScript.</p>
+
+            <p>I enjoy learning new technologies and developing
+                real-world projects.</p>
+        </section>
+
+        <!-- SKILLS SECTION -->
         <section id="Skills">
-            <h1>My skills</h1>
-            <ol>
+            <h1>My Technical Skills</h1>
+
+            <ul>
                 <li>Python Basics</li>
-                <li>HTML Basics</li>
-                <li>CSS Basics</li>
-                <li>Javascript Basics</li>
-            </ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java Basics</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MySQL</li>
+            </ul>
         </section>
+
+        <!-- PROJECTS SECTION -->
         <section id="Projects">
-            <h1>My projects</h1>
-            <table border="1">
-                <tr>
-                    <th>project</th>
-                    <th>Description</th>
-                </tr>
-                <tr>
-                    <td> Portfolio Website</td>
-                    <td>I have built a portfolio website by using HTML, CSS & Javascript</td>
-                </tr>
-                <tr>
-                    <td>Java Simple calculator</td>
-                    <td>The Smart Calculator is a Java-based desktop application designed using Swing and AWT <br> 
-                      to provide an intuitive and efficient calculator interface.</td>
-                </tr>
-                <tr>
-                    <td>RUL</td>
-                    <td>Remaining Useful Life (RUL) Estimation for medical conditions</td>
-                </tr>
-            </table>
+            <h1>My Projects</h1>
+
+            <div class="project">
+                <h2>1. NotifyHub – Smart Campus Notification System</h2>
+                <p>
+                    A centralized college announcement portal that helps
+                    students receive important announcements through
+                    priority-based notifications.
+                </p>
+                <p>
+                    <strong>Technologies:</strong>
+                    HTML, CSS, JavaScript, Node.js, Express.js and MySQL.
+                </p>
+                <p><strong>Status:</strong> Hackathon Project – In Development</p>
+            </div>
+
+            <div class="project">
+                <h2>2. Java Simple Calculator</h2>
+                <p>
+                    A Java-based desktop calculator application developed
+                    using Swing and AWT.
+                </p>
+            </div>
+
+            <div class="project">
+                <h2>3. Remaining Useful Life (RUL) Estimation</h2>
+                <p>
+                    A project focused on estimating the remaining useful
+                    life of medical-related equipment or systems.
+                </p>
+            </div>
+
+            <div class="project">
+                <h2>4. Personal Portfolio Website</h2>
+                <p>
+                    A personal website developed using HTML and CSS
+                    to showcase my skills and projects.
+                </p>
+            </div>
         </section>
+
+        <!-- CONTACT SECTION -->
         <section id="Contact">
             <h1>Contact Me</h1>
-            <p>Feel free to get in touch with me using the form below:</p>
-            <form action="">
+
+            <p>Feel free to get in touch with me!</p>
+
+            <form action="mailto:ksirisha0503@gmail.com"
+                  method="post" enctype="text/plain">
+
                 <div>
                     <label for="name">Name:</label>
-                    <input type="text">
+                    <input type="text" id="name" name="Name" required>
                 </div>
-                
+
                 <div>
                     <label for="email">Email:</label>
-                    <input type="email"><br>
-                    <b>Choose your gender :</b>
-                    <label for="male">Male</label>
-                    <input type="radio" id="male" value="male">
-                    <label for="female">Female</label>
-                    <input type="radio" id="female" value="female">
+                    <input type="email" id="email" name="Email" required>
                 </div>
-                
+
                 <div>
-                    <b>Select your interests:</b>
-                    <label for="coding">coding</label>
-                    <input type="checkbox" id="coding" value="coding">
-                    <label for="reading">reading</label>
-                    <input type="checkbox" id="reading" value="reading">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="Message" rows="4"
+                              required></textarea>
                 </div>
-                <div>
-                <label for="bio">Bio (up to 200 characters) :</label>
-                <input type="text" maxlength="200">
-                </div>
-                <button type="submit" class="submit">Submit</button>
+
+                <button type="submit" class="submit">Send Message</button>
+
             </form>
+
+            <p>GitHub:
+                <a href="https://github.com/siramma" target="_blank">
+                    Visit My GitHub Profile
+                </a>
+            </p>
         </section>
+
     </main>
-    <a href="">
-    <button class="fixedButton">TOP</button>
+
+    <a href="#top">
+        <button class="fixedButton">TOP</button>
     </a>
+
     <footer>
-        <p>@ 2025 my portfolio</p>
+        <p>&copy; 2026 Kollampally Shireesha | My Portfolio</p>
     </footer>
+
 </body>
-
-
 </html>
